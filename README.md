@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @prajakta-dc
-- 👀 I’m interested in Data Science, Machine Learning
-- 🌱 I’m currently learning NLP
-- 💞️ I’m looking to collaborate on innovative projects 
+- 👀 I’m interested in AI finance, Data Science, Machine Learning
+- 🌱 I’m currently learning Agentic workflow
+- 💞️ I’m looking to collaborate on AI projects 
 - 📫 How to reach me linked.com/in/prajakta-d-chavan/
 
 <!---
