@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @prajakta-dc
+- 👋 Hi, I’m Prajakta Chavan, a strategy consultant with avid interest in automation
 - 👀 I’m interested in AI finance, Data Science, Machine Learning
 - 🌱 I’m currently learning Agentic workflow
 - 💞️ I’m looking to collaborate on AI projects 
